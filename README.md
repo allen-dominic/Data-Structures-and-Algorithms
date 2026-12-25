@@ -30,4 +30,6 @@ Complexity assumptions:
 | Selection sort | O(n^2) | O(n^2) | O(n^2) | O(1) |
 | Insertion sort | O(n^2) | O(n) | O(n^2) | O(1) |
 | Merge sort | O(n log n) | O(n log n) | O(n log n) | O(n) |
-| Quick sort | O(n log n) | O(n log n) | O(n^2) | O(log n) average stack space |
+| Quick sort | O(n log n) | O(n log n) | O(n^2) | O(log n) 
+| Sliding Window | O(n) | O(n) | O(n) | O(n)|
+average stack space |
